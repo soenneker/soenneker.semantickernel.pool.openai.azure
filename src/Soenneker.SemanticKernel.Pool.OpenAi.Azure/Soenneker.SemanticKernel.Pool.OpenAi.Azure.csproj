@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.SemanticKernel.Pool" Version="11.0.517" />
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2198" />
+        <PackageReference Include="Soenneker.SemanticKernel.Pool" Version="11.0.519" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2200" />
     </ItemGroup>
 </Project>
